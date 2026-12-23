@@ -1,0 +1,22 @@
+{
+  "type": "FeatureCollection",
+  "name": "eudr-fixture-invalid-area-as-string",
+  "metadata": {
+    "note": "Synthetic data. The TRACES property Area is a quoted string. TRACES reads it as 0; it must be a number.",
+    "expected_finding": "area is not a number"
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "plot_id": "GH-AH-0123",
+        "ProducerCountry": "GH",
+        "Area": "3"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-1.982275, 6.348210]
+      }
+    }
+  ]
+}

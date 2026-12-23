@@ -1,0 +1,27 @@
+{
+  "type": "FeatureCollection",
+  "name": "eudr-fixture-invalid-linestring-geometry",
+  "metadata": {
+    "note": "Synthetic data. The plot boundary is a LineString. TRACES accepts only Point, MultiPoint, Polygon and MultiPolygon.",
+    "expected_finding": "geometry type not accepted"
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "plot_id": "GH-AH-0125",
+        "commodity": "cocoa",
+        "area_ha": 25.1
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-1.982275, 6.348210],
+          [-1.977725, 6.348210],
+          [-1.977725, 6.352710],
+          [-1.982275, 6.352710]
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "type": "FeatureCollection",
+  "name": "eudr-fixture-invalid-polygon-with-hole",
+  "metadata": {
+    "note": "Synthetic data. The polygon has an interior ring. TRACES does not support holes, so the plot must be split into polygons without holes.",
+    "expected_finding": "polygon with hole"
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "plot_id": "GH-AH-0122",
+        "commodity": "cocoa",
+        "area_ha": 24.1
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-1.982275, 6.348210],
+            [-1.977725, 6.348210],
+            [-1.977725, 6.352710],
+            [-1.982275, 6.352710],
+            [-1.982275, 6.348210]
+          ],
+          [
+            [-1.980455, 6.350010],
+            [-1.980455, 6.350910],
+            [-1.979545, 6.350910],
+            [-1.979545, 6.350010],
+            [-1.980455, 6.350010]
+          ]
+        ]
+      }
+    }
+  ]
+}

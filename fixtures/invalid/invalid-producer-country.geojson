@@ -1,0 +1,22 @@
+{
+  "type": "FeatureCollection",
+  "name": "eudr-fixture-invalid-invalid-producer-country",
+  "metadata": {
+    "note": "Synthetic data. ProducerCountry holds a country name. TRACES expects an ISO 3166-1 alpha-2 code, here GH.",
+    "expected_finding": "invalid producer country code"
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "plot_id": "GH-AH-0124",
+        "ProducerCountry": "Ghana",
+        "Area": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-1.982275, 6.348210]
+      }
+    }
+  ]
+}

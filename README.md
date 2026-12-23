@@ -25,6 +25,10 @@ Use these files to test EUDR plot validators, KML/CSV converters, onboarding flo
 | `fixtures/invalid/duplicate-ring.geojson` | Interior ring identical to outer ring | Invalid ring / zero area |
 | `fixtures/invalid/missing-plot-id.geojson` | Feature without a `plot_id` property | Missing stable plot identifier |
 | `fixtures/invalid/feature-without-geometry.geojson` | `"geometry": null` | Feature without geometry |
+| `fixtures/invalid/polygon-with-hole.geojson` | Polygon with an interior ring | Holes not supported by TRACES |
+| `fixtures/invalid/area-as-string.geojson` | `"Area": "3"` instead of `"Area": 3` | Area is not a number (TRACES reads 0) |
+| `fixtures/invalid/invalid-producer-country.geojson` | `ProducerCountry` is `Ghana` instead of `GH` | Invalid ISO 3166-1 alpha-2 code |
+| `fixtures/invalid/linestring-geometry.geojson` | Boundary stored as a LineString | Geometry type not accepted |
 | `fixtures/invalid/malformed.kml` | Truncated KML document | Unreadable KML |
 | `fixtures/invalid/swapped-coordinate-columns.csv` | `latitude` column contains longitude values (lat > 90) | Axis order ambiguity / out-of-range latitude |
 
